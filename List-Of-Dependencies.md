@@ -3,7 +3,7 @@ The following dependencies are built as part of obs-deps for use in OBS:
 | Dependency | OS | Version | Source |
 | :--- | :--- | :---: | :--- |
 | FFmpeg | Windows, macOS | 4.4.1 | [GitHub](https://github.com/ffmpeg/ffmpeg/tree/cc33e73618a981de7fd96385ecb34719de031f16)
-| Qt | macOS | 5.15.2 | [Official Download](https://download.qt.io/official_releases/qt/5.15/5.15.2/single/qt-everywhere-src-5.15.2.tar.xz) |
+| [Qt](https://github.com/obsproject/obs-deps/wiki/Qt---Additional-Information) | macOS | 5.15.2 | [Official Download](https://download.qt.io/official_releases/qt/5.15/5.15.2/single/qt-everywhere-src-5.15.2.tar.xz) |
 | cmocka | Windows | 1.1.5 | [Git Mirror](https://git.cryptomilk.org/projects/cmocka.git/tree/?id=9c114ac31a33217cf003bbb674c1aff7bb048917) |
 | cURL | Windows | 7.73 | [GitHub](https://github.com/curl/curl/tree/315ee3fe75dade912b48a21ceec9ccda0230d937) |
 | detours | Windows | 4.0.1 | [GitHub](https://github.com/microsoft/detours/tree/e4bfd6b03e50de46b47abfbd1e46b384f0c5f833) |
