@@ -1,4 +1,4 @@
-The following is a list of changes/patches applied to Qt as part of obs-deps.
+The following is a list of changes/patches applied to SpeexDSP as part of obs-deps.
 
 # 0001-enable-macOS-deployment-target
 
