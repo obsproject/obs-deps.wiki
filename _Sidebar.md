@@ -11,7 +11,7 @@
 * [libpng](https://github.com/obsproject/obs-deps/wiki/LibPNG-Additional-Information)
 * [libvorbis](https://github.com/obsproject/obs-deps/wiki/Libvorbis-Additional-Information)
 * [libvpx](https://github.com/obsproject/obs-deps/wiki/Libvpx-Additional-Information)
-* [librist](https://github.com/obsproject/obs-deps/wiki/Librist-Additional-Information) | Windows, macOS | 0.2.7 | [VideoLan]
+* [librist](https://github.com/obsproject/obs-deps/wiki/Librist-Additional-Information)
 * [libtheora](https://github.com/obsproject/obs-deps/wiki/Libtheora-Additional-Information)
 * [mbedtls](https://github.com/obsproject/obs-deps/wiki/MbedTLS-Additional-Information)
 * [srt](https://github.com/obsproject/obs-deps/wiki/Srt-Additional-Information)
