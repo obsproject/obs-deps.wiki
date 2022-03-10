@@ -1,6 +1,7 @@
 # General Info
 
 * [List of Dependencies](https://github.com/obsproject/obs-deps/wiki/List-Of-Dependencies)
+* [Building FFmpeg in WSL](https://github.com/obsproject/obs-deps/wiki/Using-WSL-to-cross-compile-FFmpeg)
 
 # FFmpeg Info
 
