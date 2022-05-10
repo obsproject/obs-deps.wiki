@@ -12,7 +12,7 @@ The following dependencies are built as part of obs-deps for use in OBS:
 | Jansson | macOS | 2.13.1 | [Offical Download](https://digip.org/jansson/releases/jansson-2.13.1.tar.gz) |
 | LuaJIT | Windows | 2.0.5 | [GitHub](https://github.com/luajit/luajit/tree/0bf80b07b0672ce874feedcc777afe1b791ccb5a) |
 | [LuaJIT](https://github.com/obsproject/obs-deps/wiki/LuaJIT-Additional-Information) | macOS | 2.1 | [GitHub](https://github.com/LuaJIT/LuaJIT/tree/a91d0d9d3bba1a936669cfac3244509a0f2ac0e3) |
-| ntv2 | Windows, macOS | 16.1 | [GitHub](https://github.com/aja-video/ntv2/tree/abf17cc1e7aadd9f3e4972774a3aba2812c51b75) |
+| ntv2 | Windows, macOS | 16.2 | [GitHub](https://github.com/aja-video/ntv2/tree/0acbac70a0b5e6509cca78cfbf69974c73c10db9) |
 | Python | Windows | 3.6.2 | [Official Download](https://www.python.org/ftp/python/3.6.2/python-3.6.2.exe) |
 | RNNoise | Windows, macOS | 2020-07-28 | [GitHub](https://github.com/xiph/rnnoise/tree/2938bcf94a2fe3f850df542f5de3996905059c97) |
 | [SpeexDSP](https://github.com/obsproject/obs-deps/wiki/SpeexDSP-Additional-Information) | Windows | 1.2rc3-git | [GitHub](https://github.com/xiph/speexdsp/tree/20ed3452074664ad07e380e51321b148acebdf20) |
