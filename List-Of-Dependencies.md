@@ -2,23 +2,25 @@ The following dependencies are built as part of obs-deps for use in OBS:
 
 | Dependency | OS | Version | Source |
 | :--- | :--- | :---: | :--- |
-| [FFmpeg](https://github.com/obsproject/obs-deps/wiki/FFmpeg-Additional-Information) | Windows, macOS | 4.4.1 | [GitHub](https://github.com/ffmpeg/ffmpeg/tree/cc33e73618a981de7fd96385ecb34719de031f16)
-| [Qt](https://github.com/obsproject/obs-deps/wiki/Qt---Additional-Information) | macOS | 5.15.2 | [Official Download](https://download.qt.io/official_releases/qt/5.15/5.15.2/single/qt-everywhere-src-5.15.2.tar.xz) |
-| cmocka | Windows | 1.1.5 | [Git Mirror](https://git.cryptomilk.org/projects/cmocka.git/tree/?id=9c114ac31a33217cf003bbb674c1aff7bb048917) |
-| cURL | Windows | 7.73 | [GitHub](https://github.com/curl/curl/tree/315ee3fe75dade912b48a21ceec9ccda0230d937) |
-| detours | Windows | 4.0.1 | [GitHub](https://github.com/microsoft/detours/tree/e4bfd6b03e50de46b47abfbd1e46b384f0c5f833) |
-| Freetype | Windows | 2.10.4 | [GitHub](https://github.com/freetype/freetype/tree/6a2b3e4007e794bfc6c91030d0ed987f925164a8) |
-| Freetype | macOS | 2.10.4 | [SourceForge](https://downloads.sourceforge.net/project/freetype/freetype2/2.10.4/freetype-2.10.4.tar.xz) |
-| Jansson | macOS | 2.13.1 | [Offical Download](https://digip.org/jansson/releases/jansson-2.13.1.tar.gz) |
-| LuaJIT | Windows | 2.0.5 | [GitHub](https://github.com/luajit/luajit/tree/0bf80b07b0672ce874feedcc777afe1b791ccb5a) |
-| [LuaJIT](https://github.com/obsproject/obs-deps/wiki/LuaJIT-Additional-Information) | macOS | 2.1 | [GitHub](https://github.com/LuaJIT/LuaJIT/tree/a91d0d9d3bba1a936669cfac3244509a0f2ac0e3) |
+| [FFmpeg](https://github.com/obsproject/obs-deps/wiki/FFmpeg-Additional-Information) | Windows, macOS | 5.1.2 | [GitHub](https://github.com/ffmpeg/ffmpeg/tree/eacfcbae690f914a4b1b4ad06999f138540cc3d8) |
+| [Qt](https://github.com/obsproject/obs-deps/wiki/Qt---Additional-Information) | macOS | 6.4.1 | [Official Download](https://download.qt.io/official_releases/qt/6.4/6.4.1/single/qt-everywhere-src-6.4.1.tar.xz) |
+| [Qt](https://github.com/obsproject/obs-deps/wiki/Qt---Additional-Information) | Windows | 6.3.1 | [Official Download](https://download.qt.io/official_releases/qt/6.3/6.3.1/single/qt-everywhere-src-6.3.1.tar.xz) |
+| cmocka | Windows | 1.1.5 | [Git Mirror](https://git.cryptomilk.org/projects/cmocka.git/tree/?id=59dc0013f9f29fcf212fe4911c78e734263ce24c) |
+| curl | Windows | 7.86.0 | [GitHub](https://github.com/curl/curl/tree/cd95ee9f771361acf241629d2fe5507e308082a2) |
+| Detours | Windows | 4.0.1 | [GitHub](https://github.com/microsoft/detours/tree/e4bfd6b03e50de46b47abfbd1e46b384f0c5f833) |
+| FreeType | Windows | 2.12.1 | [GitHub](https://github.com/freetype/freetype/tree/e8ebfe988b5f57bfb9a3ecb13c70d9791bce9ecf) |
+| FreeType | macOS | 2.12.1 | [SourceForge](https://downloads.sourceforge.net/project/freetype/freetype2/2.12.1/freetype-2.12.1.tar.xz) |
+| Jansson | Windows | 2.14 | [Offical Download](https://github.com/akheron/jansson/tree/684e18c927e89615c2d501737e90018f4930d6c5) |
+| Jansson | macOS | 2.14 | [Offical Download](https://github.com/akheron/jansson/releases/download/v2.14/jansson-2.14.tar.gz) |
+| [LuaJIT](https://github.com/obsproject/obs-deps/wiki/LuaJIT-Additional-Information) | Windows | 2.1 | [GitHub](https://github.com/LuaJIT/LuaJIT/tree/7a0cf5fd4c6c841d0455a51271af4fd4390c7884) |
 | ntv2 | Windows, macOS | 16.2 | [GitHub](https://github.com/aja-video/ntv2/tree/0acbac70a0b5e6509cca78cfbf69974c73c10db9) |
-| Python | Windows | 3.6.2 | [Official Download](https://www.python.org/ftp/python/3.6.2/python-3.6.2.exe) |
-| RNNoise | Windows, macOS | 2020-07-28 | [GitHub](https://github.com/xiph/rnnoise/tree/2938bcf94a2fe3f850df542f5de3996905059c97) |
-| [SpeexDSP](https://github.com/obsproject/obs-deps/wiki/SpeexDSP-Additional-Information) | Windows | 1.2rc3-git | [GitHub](https://github.com/xiph/speexdsp/tree/20ed3452074664ad07e380e51321b148acebdf20) |
-| [SpeexDSP](https://github.com/obsproject/obs-deps/wiki/SpeexDSP-Additional-Information) | macOS | 1.2.0 | [GitHub Download](https://github.com/xiph/speexdsp/archive/SpeexDSP-1.2.0.tar.gz) |
-| Swig | Windows | 3.0.12 | [SourceForge](https://downloads.sourceforge.net/project/swig/swigwin/swigwin-3.0.12/swigwin-3.0.12.zip) |
-| VulkanSDK | Windows | 1.2.131.2 | [OBS CDN](https://cdn-fastly.obsproject.com/downloads/VulkanSDK-1.2.131.2-Installer-Components.7z) |
+| Python | Windows | 3.8.10 | [Official Download](https://www.python.org/ftp/python/3.8.10/python-3.8.10.exe) |
+| RNNoise | Windows | 2020-07-28 | [GitHub](https://github.com/almoghamdani/rnnoise-cmake/tree/2938bcf94a2fe3f850df542f5de3996905059c97) |
+| RNNoise | macOS | 2020-07-28 | [GitHub](https://github.com/xiph/rnnoise/tree/085d8f484af6141b1b88281a4043fb9215cead01) |
+| [SpeexDSP](https://github.com/obsproject/obs-deps/wiki/SpeexDSP-Additional-Information) | Windows | 1.2.1 | [GitHub](https://github.com/xiph/speexdsp/tree/1b28a0f61bc31162979e1f26f3981fc3637095c8) |
+| [SpeexDSP](https://github.com/obsproject/obs-deps/wiki/SpeexDSP-Additional-Information) | macOS | 1.2.1 | [GitHub Download](https://github.com/xiph/speexdsp/archive/SpeexDSP-1.2.1.tar.gz) |
+| SWIG | Windows, macOS | 4.1.0-git | [GitHub](https://github.com/swig/swig/tree/4dd285fad736c014224ef2ad25b85e17f3dce1f9) |
+| VulkanSDK | Windows | 1.3.216.0 | [OBS CDN](https://cdn-fastly.obsproject.com/downloads/VulkanSDK-1.3.216.0-Installer-Components.7z) |
 
 # FFmpeg Encoders
 | Encoder | OS | Version | Source |
