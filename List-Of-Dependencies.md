@@ -10,8 +10,8 @@ The following dependencies are built as part of obs-deps for use in OBS:
 | Detours | Windows | 4.0.1 | [GitHub](https://github.com/microsoft/detours/tree/e4bfd6b03e50de46b47abfbd1e46b384f0c5f833) |
 | FreeType | Windows | 2.12.1 | [GitHub](https://github.com/freetype/freetype/tree/e8ebfe988b5f57bfb9a3ecb13c70d9791bce9ecf) |
 | FreeType | macOS | 2.12.1 | [SourceForge](https://downloads.sourceforge.net/project/freetype/freetype2/2.12.1/freetype-2.12.1.tar.xz) |
-| Jansson | Windows | 2.14 | [Offical Download](https://github.com/akheron/jansson/tree/684e18c927e89615c2d501737e90018f4930d6c5) |
-| Jansson | macOS | 2.14 | [Offical Download](https://github.com/akheron/jansson/releases/download/v2.14/jansson-2.14.tar.gz) |
+| Jansson | Windows | 2.14 | [Official Download](https://github.com/akheron/jansson/tree/684e18c927e89615c2d501737e90018f4930d6c5) |
+| Jansson | macOS | 2.14 | [Official Download](https://github.com/akheron/jansson/releases/download/v2.14/jansson-2.14.tar.gz) |
 | [LuaJIT](https://github.com/obsproject/obs-deps/wiki/LuaJIT-Additional-Information) | Windows | 2.1 | [GitHub](https://github.com/LuaJIT/LuaJIT/tree/7a0cf5fd4c6c841d0455a51271af4fd4390c7884) |
 | ntv2 | Windows, macOS | 16.2 | [GitHub](https://github.com/aja-video/ntv2/tree/0acbac70a0b5e6509cca78cfbf69974c73c10db9) |
 | Python | Windows | 3.8.10 | [Official Download](https://www.python.org/ftp/python/3.8.10/python-3.8.10.exe) |
