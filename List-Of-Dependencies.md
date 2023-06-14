@@ -4,6 +4,7 @@ The following dependencies are built as part of obs-deps for use in OBS:
 | :--- | :--- | :---: | :--- |
 | [FFmpeg](https://github.com/obsproject/obs-deps/wiki/FFmpeg-Additional-Information) | Windows, macOS | 6.0-git | [GitHub](https://github.com/ffmpeg/ffmpeg/tree/a6dc92968a325d331bb6dcf9b3b2248026cd1d6c) |
 | [Qt](https://github.com/obsproject/obs-deps/wiki/Qt---Additional-Information) | Windows, macOS | 6.4.3 | [Official Download](https://download.qt.io/official_releases/qt/6.4/6.4.3/single/qt-everywhere-src-6.4.3.tar.xz) |
+| Asio | Windows, macOS | 1.12.1 | [GitHub](https://github.com/chriskohlhoff/asio/tree/b73dc1d2c0ecb9452a87c26544d7f71e24342df6) |
 | cmocka | Windows | 1.1.7 | [Git Mirror](https://git.cryptomilk.org/projects/cmocka.git/tree/?id=a01cc69ee9536f90e57c61a198f2d1944d3d4313) |
 | curl | Windows | 7.88.1 | [GitHub](https://github.com/curl/curl/tree/046209e561b7e9b5aab1aef7daebf29ee6e6e8c7) |
 | Detours | Windows | 4.0.1 | [GitHub](https://github.com/microsoft/detours/tree/e4bfd6b03e50de46b47abfbd1e46b384f0c5f833) |
@@ -12,14 +13,20 @@ The following dependencies are built as part of obs-deps for use in OBS:
 | Jansson | Windows | 2.14 | [Official Download](https://github.com/akheron/jansson/tree/684e18c927e89615c2d501737e90018f4930d6c5) |
 | Jansson | macOS | 2.14 | [Official Download](https://github.com/akheron/jansson/releases/download/v2.14/jansson-2.14.tar.gz) |
 | [LuaJIT](https://github.com/obsproject/obs-deps/wiki/LuaJIT-Additional-Information) | Windows | 2.1 | [GitHub](https://github.com/LuaJIT/LuaJIT/tree/505e2c03de35e2718eef0d2d3660712e06dadf1f) |
+| nlohmann-json | Windows, macOS | 3.11.2 | [GitHub](https://github.com/nlohmann/json/tree/bc889afb4c5bf1c0d8ee29ef35eaaf4c8bef8a5d) |
 | ntv2 | Windows, macOS | 16.2 | [GitHub](https://github.com/aja-video/ntv2/tree/0acbac70a0b5e6509cca78cfbf69974c73c10db9) |
 | Python | Windows | 3.8.10 | [Official Download](https://www.python.org/ftp/python/3.8.10/python-3.8.10.exe) |
 | RNNoise | Windows | 2020-07-28 | [GitHub](https://github.com/almoghamdani/rnnoise-cmake/tree/2938bcf94a2fe3f850df542f5de3996905059c97) |
 | RNNoise | macOS | 2020-07-28 | [GitHub](https://github.com/xiph/rnnoise/tree/085d8f484af6141b1b88281a4043fb9215cead01) |
+| Sparkle | macOS | 2.3.2 | [GitHub Download](https://github.com/sparkle-project/Sparkle/releases/download/2.3.2/Sparkle-2.3.2.tar.xz) |
 | [SpeexDSP](https://github.com/obsproject/obs-deps/wiki/SpeexDSP-Additional-Information) | Windows | 1.2.1 | [GitHub](https://github.com/xiph/speexdsp/tree/1b28a0f61bc31162979e1f26f3981fc3637095c8) |
 | [SpeexDSP](https://github.com/obsproject/obs-deps/wiki/SpeexDSP-Additional-Information) | macOS | 1.2.1 | [GitHub Download](https://github.com/xiph/speexdsp/archive/SpeexDSP-1.2.1.tar.gz) |
 | SWIG | Windows, macOS | 4.1.0-git | [GitHub](https://github.com/swig/swig/tree/4dd285fad736c014224ef2ad25b85e17f3dce1f9) |
+| VLC | Windows | 3.0.8 | [OBS CDN](https://cdn-fastly.obsproject.com/downloads/vlc.zip) |
+| VLC | macOS | 3.0.8 | [Official Download](https://downloads.videolan.org/vlc/3.0.8/vlc-3.0.8.tar.xz) |
 | VulkanSDK | Windows | 1.3.216.0 | [OBS CDN](https://cdn-fastly.obsproject.com/downloads/VulkanSDK-1.3.216.0-Installer-Components.7z) |
+| WebSocket++ | Windows, macOS | 0.8.2 | [GitHub](https://github.com/zaphoyd/websocketpp/tree/56123c87598f8b1dd471be83ca841ceae07f95ba) |
+| Zstandard | Windows | 1.5.4 | [GitHub](https://github.com/facebook/zstd/tree/945f27758c0fd67b636103a38dbf050266c6b90a) |
 
 # FFmpeg Encoders
 | Encoder | OS | Version | Source |
